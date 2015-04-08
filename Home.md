@@ -1,1 +1,1 @@
-Welcome to the wba2_aufgaben wiki!
+[[Kickoff-Aufgaben]]
